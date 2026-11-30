@@ -1,6 +1,6 @@
 # Wordwise
 
-Wordwise is a desktop practice app for the 2026 TOEFL iBT format. Work through Reading, Writing and Speaking exercises on your own computer, review the evidence behind an answer, and revisit mistakes across sessions. **Listening practice is not included.**
+Wordwise is a desktop practice app for the 2026 TOEFL iBT format with hundreds of original practices. Work through Reading, Writing and Speaking exercises on your own computer, review the evidence behind an answer, and revisit mistakes across sessions. **Listening practice is not included.**
 
 ![Wordwise Reading practice on a fresh profile](docs/reading.png)
 
