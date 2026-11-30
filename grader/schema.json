@@ -1,0 +1,89 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "score",
+    "rationale",
+    "taskAchievement",
+    "organization",
+    "language",
+    "strengths",
+    "improvements",
+    "corrections",
+    "revisedAnswer",
+    "revisionNotes"
+  ],
+  "properties": {
+    "score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "taskAchievement": {
+      "type": "string"
+    },
+    "organization": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "strengths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "improvements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "corrections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "original",
+          "improved",
+          "reason",
+          "category"
+        ],
+        "properties": {
+          "original": {
+            "type": "string"
+          },
+          "improved": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "error",
+              "style",
+              "development"
+            ]
+          }
+        }
+      }
+    },
+    "revisedAnswer": {
+      "type": "string",
+      "pattern": "^\\s*\\S+(?:\\s+\\S+){99,}\\s*$"
+    },
+    "revisionNotes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

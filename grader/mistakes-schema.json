@@ -1,0 +1,1 @@
+{"type":"object","additionalProperties":false,"required":["findings"],"properties":{"findings":{"type":"array","maxItems":6,"items":{"type":"object","additionalProperties":false,"required":["task","code","eventIds","reason"],"properties":{"task":{"type":"string"},"code":{"type":"string"},"eventIds":{"type":"array","items":{"type":"string"}},"reason":{"type":"string"}}}}}}

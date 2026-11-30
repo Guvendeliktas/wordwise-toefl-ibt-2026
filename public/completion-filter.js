@@ -1,0 +1,2 @@
+export function matchesCompletion(value,completed){return value==='completed'?completed:value==='uncompleted'?!completed:true;}
+export function completionFilter(value,id){return '<label class="completion-filter" for="'+id+'"><span>Durum</span><select id="'+id+'" class="filter-select"><option value="all" '+(value==='all'?'selected':'')+'>Tümü</option><option value="completed" '+(value==='completed'?'selected':'')+'>Tamamlananlar</option><option value="uncompleted" '+(value==='uncompleted'?'selected':'')+'>Tamamlanmayanlar</option></select></label>';}

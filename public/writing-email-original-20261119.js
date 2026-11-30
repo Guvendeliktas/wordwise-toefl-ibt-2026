@@ -1,0 +1,53 @@
+const rows=[
+ ['A Locker That Will Not Open',
+  'You rented a locker at your local swimming pool. This morning, the lock stopped turning, and your towel and house keys are still inside. The pool closes early today, and you cannot return tomorrow. You want the front desk to help you collect your belongings.',
+  'Swimming pool front desk','Help opening my locker',
+  ['Describe the locker problem and what is inside.','Explain why you need access today.','Ask how staff can help you retrieve your belongings.']],
+ ['A Different Day for the Book Club',
+  'You usually host a small book club at your apartment on Thursdays. Next Thursday, a relative is arriving from out of town, so you cannot host that evening. You can still host on two other evenings and want to check which one suits the group.',
+  'Your book club members','Rescheduling next week’s book club',
+  ['Explain why the usual meeting time will not work.','Offer two alternative times.','Ask members to tell you which option they prefer.']],
+ ['Helping a New Coworker Find Lunch',
+  'A new coworker, Lina, asked where she can get lunch near the office. She has only half an hour between meetings and would prefer to take her food back to her desk. You know a nearby place that fits her schedule and want to show her where it is.',
+  'Lina, your coworker','A quick lunch near the office',
+  ['Recommend a place and explain how to find it.','Explain why it suits Lina’s schedule and plans.','Offer to show her how to get there.']],
+ ['An Unclaimed Umbrella',
+  'After a friend’s birthday dinner, you noticed an umbrella beside the chair where you were sitting. You left it with the restaurant staff. The next day, another guest asks whether anyone saw their umbrella. You know how they can check whether the one you found was theirs.',
+  'Morgan, another dinner guest','The umbrella from last night',
+  ['Describe the umbrella you found and where you found it.','Explain what you did with it.','Suggest how Morgan can check and collect it.']],
+ ['A Problem With the Hallway Light',
+  'The light outside your apartment has stopped working. You already checked that the other lights in the building are on, but the hallway near your door is dark at night. You want to report the problem and find out whether someone can fix it this week.',
+  'Your building manager','Hallway light outside my apartment',
+  ['Describe where the light is and what you noticed.','Explain how the problem affects you.','Ask when someone could inspect or repair it.']],
+ ['An Item Left at the Library',
+  'You returned a library book yesterday and later realized that you had left a handwritten recipe inside it. The recipe came from a family member, and you do not have a copy. You want to see if the staff can find the note before the book is borrowed again.',
+  'Library circulation staff','A note inside a returned book',
+  ['Give the staff enough information to identify the book.','Describe the note and explain why it matters.','Ask how to collect the note if found.']],
+ ['Taking Over the First Half of a Shift',
+  'You and your coworker Erin agreed to cover different parts of Saturday’s shift. You now need to arrive later than planned because of a home appointment. Erin may be able to start earlier, and you can offer to cover another shift in exchange.',
+  'Erin, your coworker','A possible Saturday shift swap',
+  ['Explain the scheduling problem and apologize for the change.','Ask Erin to cover a specific part of the shift.','Offer a way to return the favor.']],
+ ['Picking Up a Used Table',
+  'You saw a small dining table for sale in a local community group. You are interested, but your car is small and you can only collect it on a weekend morning. Before agreeing to buy it, you want to check whether you can transport it.',
+  'The table’s seller','Questions about the dining table',
+  ['Explain that you are interested in buying the table.','Ask for the table’s dimensions.','Suggest a pickup time and ask whether it works.']],
+ ['A Room for a Family Visit',
+  'Your cousin is visiting for the weekend and asked you to recommend a place to stay. The hotel you had in mind is fully booked, but you found a guesthouse near a bus stop. Your cousin wants to be able to get around without a car.',
+  'Your cousin','A place to stay this weekend',
+  ['Explain why your original suggestion will not work.','Describe the alternative and explain how its location helps.','Offer to help with the next step.']],
+ ['A Missing File From a Meeting',
+  'You promised to send your manager the notes from today’s meeting. You finished most of them, but you missed the last decision because you had to answer a call. A colleague, Ravi, stayed until the end, and you need to check that detail before sending the notes.',
+  'Ravi, your colleague','Checking the last meeting decision',
+  ['Explain why you are contacting Ravi.','Ask him to confirm what was decided at the end.','Tell him when you plan to send the completed notes.']],
+];
+
+export const conciseEmailTasks=rows.map(([title,context,recipient,subject,requirements],i)=>({
+ id:'writing-email-original-20261119-'+String(i+1).padStart(3,'0'),
+ title,scenario:context,recipient,subject,requirements,
+ taskId:'writing.email',contentVersion:1,status:'published',timerSeconds:420,blindChoice:true,
+ review:{reviewedAt:'2026-11-19',formatChecked:true,originalityChecked:true,method:'Özgün kısa senaryo ve üç iletişim isteği. ETS zorluk ölçümü değildir.'},
+}));
+
+// These evaluations already exist in the local job archive.
+export const retainedNovember17EmailIds=new Set([1,2,3,4,5].map(n=>'writing-email-original-20261117-'+String(n).padStart(3,'0')));
+

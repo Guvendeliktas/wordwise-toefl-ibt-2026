@@ -1,0 +1,4 @@
+// Metadata only: all prompts and peer posts are individually authored.
+const review={formatChecked:true,keysChecked:true,distractorsChecked:true,originalityChecked:true,reviewedAt:'2026-10-30',method:'Model destekli editoryal inceleme; ETS kalibrasyonu değildir.'};
+export const E=(n,title,scenario,recipient,subject,requirements,focus)=>({id:'writing-email-expansion-'+String(n).padStart(3,'0'),title,scenario,recipient,subject,requirements,focus,taskId:'writing.email',contentVersion:1,status:'published',timerSeconds:420,review});
+export const D=(n,title,question,first,second,focus)=>({id:'writing-discussion-expansion-'+String(n).padStart(3,'0'),title,professor:'Professor Morgan',question,posts:[{name:'Alex',text:first},{name:'Robin',text:second}],focus,taskId:'writing.discussion',contentVersion:1,status:'published',timerSeconds:600,review});
