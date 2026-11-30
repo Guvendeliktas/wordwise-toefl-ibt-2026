@@ -44,3 +44,6 @@ The loopback server stores progress, recordings, transcripts, evaluations and ba
 
 Run `npm test` for release checks. Wordwise is an independent project and has no affiliation with ETS.
 
+## Copyright
+
+Copyright © 2026 Guvendeliktas. All rights reserved. See [LICENSE](LICENSE).
